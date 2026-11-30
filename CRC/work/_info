@@ -1,0 +1,70 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/p_datA/codes/crC
+vcrc
+!s110 1775804757
+!i10b 1
+!s100 VzoICb3=GzRYPB9HbO4Tn3
+IThXQ9>XzX`Nb:g6KoXKmQ0
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1775804754
+Z2 8crc.v
+Z3 Fcrc.v
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1775804757.000000
+!s107 crc.v|
+!s90 -reportprogress|300|crc.v|
+!i113 1
+Z5 tCvgOpt 0
+vcrc3_parallel
+Z6 !s110 1775815085
+!i10b 1
+!s100 L=:9iTUTCC:7ngIY1;kfQ3
+I0JmW4G?V^EiXc30GJiI8?2
+R1
+R0
+w1775815082
+R2
+R3
+L0 4
+R4
+r1
+!s85 0
+31
+Z7 !s108 1775815085.000000
+Z8 !s107 crc.v|crc_tb.v|
+Z9 !s90 -reportprogress|300|crc_tb.v|
+!i113 1
+R5
+vtb_crc
+R6
+!i10b 1
+!s100 DN87GCdKRCdXRz2OZN<3A3
+I2GI>0PBIRZ3^_N3W4DK>[2
+R1
+R0
+w1775815030
+8crc_tb.v
+Fcrc_tb.v
+L0 6
+R4
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R5

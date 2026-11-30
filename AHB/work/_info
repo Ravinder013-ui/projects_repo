@@ -1,0 +1,526 @@
+m255
+K4
+z2
+Z0 !s12c _opt2
+Z1 !s99 nomlopt
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+Z2 !s12c _opt
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+Z3 !s12c _opt1
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R0
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R3
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+R2
+R1
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z4 dD:/p_daTA/codes/AHB
+T_opt
+!s110 1785067659
+VBf4U3:4zF3jbSz@1W8K2G1
+Z5 04 6 4 work ahb_tb fast 0
+=1-200b747dae5c-6a65f88b-13a-3ae0
+R1
+Z6 !s12f OEM100
+Z7 !s12b OEM100
+Z8 !s124 OEM100
+Z9 o-quiet -auto_acc_if_foreign -work work +acc
+Z10 tCvgOpt 0
+n@_opt
+Z11 OL;O;2024.1;79
+R4
+T_opt1
+!s110 1784771899
+V2EjXC75cOOjee<NH^Xl;71
+R5
+=1-200b747dae5c-6a61753b-85-7d28
+R1
+R6
+R7
+R8
+R9
+R10
+n@_opt1
+R11
+R4
+T_opt2
+!s110 1785998371
+VkZe]FO=A[FA=MN;b>F`k43
+R5
+=1-200b747dae5c-6a742c23-11e-2f84
+R1
+R6
+R7
+R8
+R9
+R10
+n@_opt2
+R11
+vahb_master
+Z12 2filelist.sv
+Z13 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z14 !s110 1785998370
+!i10b 1
+!s100 UH:?R4loNJz^i;c9b0h5_3
+I:BeE`=R6dWPm8E486PD=N3
+S1
+Z15 dD:/p_daTA/codes/ahB
+w1785998190
+8ahb_master.sv
+Fahb_master.sv
+!i122 265
+L0 3 285
+Z16 VDg1SIo80bB@j0V0VzS_@n1
+Z17 OL;L;2024.1;79
+r1
+!s85 0
+31
+Z18 !s108 1785998370.000000
+Z19 !s107 ahb_tb.sv|ahb_top.sv|ahb_slave.sv|ahb_master.sv|sram.sv|filelist.sv|
+Z20 !s90 -reportprogress|300|filelist.sv|
+!i113 0
+Z21 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R10
+vahb_slave
+R12
+R13
+R14
+!i10b 1
+!s100 eNM`]C[_iP2[An7`@3zQi0
+IU66bMbB2b4PaV>RZVJjgI1
+S1
+R15
+w1785052557
+8ahb_slave.sv
+Fahb_slave.sv
+!i122 265
+L0 1 105
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vahb_tb
+R12
+R13
+R14
+!i10b 1
+!s100 R3<`OlkG0Dge`NDIZmAbZ1
+I9B@DZTKA0Dcm__<R:]6>A0
+S1
+R15
+w1785998367
+8ahb_tb.sv
+Fahb_tb.sv
+!i122 265
+L0 4 187
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vahb_top
+R12
+R13
+R14
+!i10b 1
+!s100 3M9IDKemJ924`d:AjmDBb2
+IBZmbLb@34m:8KF^B@^l[R2
+S1
+R15
+w1784741190
+8ahb_top.sv
+Fahb_top.sv
+!i122 265
+L0 5 98
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10
+vsram
+R12
+R13
+R14
+!i10b 1
+!s100 8X<oK8_GH9O?[X]lV3[P<2
+IDK[[V`hiL[LH15`]:2NCF3
+S1
+R15
+w1784562711
+8sram.sv
+Fsram.sv
+!i122 265
+L0 1 30
+R16
+R17
+r1
+!s85 0
+31
+R18
+R19
+R20
+!i113 0
+R21
+R10

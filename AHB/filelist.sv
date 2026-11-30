@@ -1,0 +1,6 @@
+`include "sram.sv"
+`include "ahb_master.sv"
+`include "ahb_slave.sv"
+`include "ahb_top.sv"
+`include "ahb_tb.sv"
+// `include "ahb_decoder.sv"

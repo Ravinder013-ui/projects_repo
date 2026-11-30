@@ -1,0 +1,76 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2024.1 2024.02, Feb  1 2024
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dD:/p_datA/codes/fiFO
+T_opt
+!s110 1785844134
+VVV]maEg:BUXY>]U@HT=ZM2
+04 13 4 work async_fifo_tb fast 0
+=1-200b747dae5c-6a71d1a6-e6-182c
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z2 tCvgOpt 0
+n@_opt
+OL;O;2024.1;79
+vasync_fifo
+Z3 2async_fifo_tb.sv
+Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z5 !s110 1785844133
+!i10b 1
+!s100 @gbc[j1d;_PD@Y^H<fbiE1
+I9a^_R6^Rhk<]I?95EO0^C3
+S1
+R1
+w1761806448
+Fasync_fifo.sv
+Z6 Fasync_fifo_tb.sv
+!i122 0
+L0 1 137
+Z7 VDg1SIo80bB@j0V0VzS_@n1
+Z8 OL;L;2024.1;79
+r1
+!s85 0
+31
+Z9 !s108 1785844133.000000
+Z10 !s107 async_fifo.sv|async_fifo_tb.sv|
+Z11 !s90 -reportprogress|300|async_fifo_tb.sv|
+!i113 0
+Z12 o-L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R2
+vasync_fifo_tb
+R3
+R4
+R5
+!i10b 1
+!s100 EMSoacGK16bJSeHk1Yj:W2
+IC83:o@aWj4>n`EI`[KYjA2
+S1
+R1
+w1758197115
+8async_fifo_tb.sv
+R6
+!i122 0
+L0 6 114
+R7
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!i113 0
+R12
+R2

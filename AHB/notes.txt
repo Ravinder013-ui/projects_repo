@@ -1,0 +1,4 @@
+1. for a brust trx if slave suppor only byte address then 
+how it will handle 32 bit data bus since on 32 bit data but data will be available for only one hclk. 
+
+2. 
